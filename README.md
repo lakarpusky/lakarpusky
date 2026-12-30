@@ -6,5 +6,5 @@ Software Engineer
 Building products, not just features  
 Architecting web & mobile experiences that scale.
 ## Stack
-[![My Skills](https://skillicons.dev/icons?i=js,swift,vim,nodejs,bash,apple)](https://skillicons.dev)  
+[![My Skills](https://skillicons.dev/icons?i=js,ts,swift,vim,nodejs,bash,apple)](https://skillicons.dev)  
 <b><sub>🎧 Fueled by Spotify &nbsp; 🌀 Browsing w/ Helium &nbsp; ⚡ Obsessed with performance</sub></b>
